@@ -3,3 +3,16 @@ ThreeJS-Map_PROMPTS_ALL.md
 viewer/node_modules/
 viewer/dist/
 CLAUDE.md
+video/captions.srt
+video/capture.mjs
+video/script.md
+video/tts.ps1
+video/.gitignore
+video/shots/1-spirit.html
+video/shots/2-classify.html
+video/shots/img/spirit-map.png
+video/shots/3-map.html
+video/shots/4-ride.html
+video/shots/5-end.html
+video/shots/shot.css
+video/shots/shot.js
