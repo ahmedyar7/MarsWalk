@@ -10,7 +10,7 @@ Built for the NASA Space Apps Challenge 2026, challenge _Interplanetary Survival
 
 [![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-DeepLabV3%2B-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![License](https://img.shields.io/badge/license-unspecified-lightgrey)](#license)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![Live map](https://img.shields.io/badge/live-traverse%20map-orange)](https://ahmedyar7.github.io/MarsWalk/)
 [![Live demo](https://img.shields.io/badge/%F0%9F%A4%97%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/ahmedyar/marswalk)
 [![3D viewer](https://img.shields.io/badge/live-3D%20terrain%20viewer-orange)](https://ahmedyar7.github.io/MarsWalk/viewer-app/)
@@ -442,6 +442,6 @@ Software: PyTorch, `segmentation-models-pytorch`, Hugging Face `datasets`, Gradi
 
 ## License
 
-This repository does not yet include a license file. Until one is added, all rights are reserved by the authors. The datasets listed above remain under their own terms.
+The code in this repository is released under the [MIT License](LICENSE). The datasets listed above remain under their own terms.
 
 NASA does not endorse any non-U.S. Government entity and is not responsible for information contained on non-U.S. Government websites.
