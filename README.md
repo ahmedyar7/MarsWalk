@@ -14,6 +14,7 @@ Built for the NASA Space Apps Challenge 2026, challenge _Interplanetary Survival
 [![Live map](https://img.shields.io/badge/live-traverse%20map-orange)](https://ahmedyar7.github.io/MarsWalk/)
 [![Live demo](https://img.shields.io/badge/%F0%9F%A4%97%20demo-Hugging%20Face-yellow)](https://huggingface.co/spaces/ahmedyar/marswalk)
 [![3D viewer](https://img.shields.io/badge/live-3D%20terrain%20viewer-orange)](https://ahmedyar7.github.io/MarsWalk/viewer-app/)
+[![Video](https://img.shields.io/badge/video-pitch%20%26%20demo-FF0000?logo=youtube&logoColor=white)](https://youtu.be/2wbs7XWTIAo)
 
 <table>
   <tr>
@@ -31,6 +32,12 @@ Built for the NASA Space Apps Challenge 2026, challenge _Interplanetary Survival
 ---
 
 ## See it in motion
+
+<p align="center">
+  <a href="https://youtu.be/2wbs7XWTIAo"><img src="https://img.youtube.com/vi/2wbs7XWTIAo/maxresdefault.jpg" alt="Marswalk pitch and demo video on YouTube" width="100%"></a>
+  <br>
+  <sub><b>Pitch and demo.</b> The problem, the terrain model and the planned route. <a href="https://youtu.be/2wbs7XWTIAo">Watch on YouTube →</a></sub>
+</p>
 
 <p align="center">
   <a href="https://ahmedyar7.github.io/MarsWalk/viewer-app/"><img src="media/threejs-rover-view.gif" alt="Three.js terrain viewer: Gale Crater shaded by traversal cost, with the planned route, the direct line and the 12 imaging stations" width="100%"></a>

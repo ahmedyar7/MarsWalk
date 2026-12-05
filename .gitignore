@@ -18,3 +18,15 @@ video/shots/5-end.html
 video/shots/shot.css
 video/shots/shot.js
 space-apps-inspirations/
+VIDEO_PROMPT.md
+DEMO_SCRIPT.md
+data/cache/gale/eva_dem_1m.npz
+data/cache/gale/regional_dem.npz
+data/raw/gale/fetched.json
+data/raw/gale/MSL_traverse.json
+data/raw/gale/MSL_waypoints.json
+pipeline/__pycache__/__init__.cpython-314.pyc
+pipeline/__pycache__/build.cpython-314.pyc
+pipeline/__pycache__/core.cpython-314.pyc
+pipeline/__pycache__/fetch.cpython-314.pyc
+pipeline/__pycache__/test_core.cpython-314.pyc
