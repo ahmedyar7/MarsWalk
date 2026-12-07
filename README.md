@@ -4,7 +4,7 @@
 
 # <img src="assets/Orange%20Route%20Targeting%20Icon.png" alt="Marswalk logo" width="44" align="top"> Marswalk — Terrain-Safety Traverse Planning for Mars Surface Crews
 
-A terrain-safety traverse planner that labels every pixel of Mars rover imagery as soil, bedrock, sand or big rock, then plans a crew route that avoids the ground that ended Spirit's mission.
+A terrain-safety traverse planner that labels every pixel of Mars rover imagery as soil, bedrock, sand or big rock, then plans a crew route that avoids the ground that ended Spirit's mission....
 
 Built for the NASA Space Apps Challenge 2026, challenge _Interplanetary Survival Guide: Martian Map_.
 
