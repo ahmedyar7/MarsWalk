@@ -29,7 +29,7 @@ Built for the NASA Space Apps Challenge 2026, challenge _Interplanetary Survival
 
 **Headline result:** on a 40.8 km traverse in Gale Crater, the Marswalk route is 17% longer than the straight line but has **40% less hazard exposure** (0.302 → 0.180). The terrain model scores **0.715 mIoU** on the held-out expert-labelled AI4Mars test set, compared with 0.128 for an all-soil baseline, and **0.913 IoU on sand**.
 
----
+------
 
 ## See it in motion
 
